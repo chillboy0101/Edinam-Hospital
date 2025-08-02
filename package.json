@@ -1,0 +1,36 @@
+{
+  "name": "edinam-hospital-website",
+  "version": "1.0.0",
+  "description": "Comprehensive hospital website with appointment booking, VR tour, chatbot, and pharmacy system",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.16.0",
+    "lucide-react": "^0.292.0",
+    "react-hook-form": "^7.47.0",
+    "date-fns": "^2.30.0",
+    "react-calendar": "^4.6.0",
+    "socket.io-client": "^4.7.0",
+    "axios": "^1.6.0",
+    "react-hot-toast": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.2.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "eslint": "^8.51.0",
+    "eslint-config-next": "^14.0.0"
+  }
+} 
